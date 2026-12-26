@@ -14,7 +14,7 @@ The roadmap page of the **Generative and Agentic AI** course by Dr. Muhammad Ari
 |---|---|---|---|
 | **1 · Use** AI models | 0 Lab set-up · 1 Frontier models and prompting · 2 Open-source models and LLM apps · 3 Multi-modality and evaluation | Lec 00 – 15, 11A | 1 · Multimodal AI Assistant |
 | **2 · Understand** and adapt models | 4 Under the hood · 5 Fine-tuning | Lec 16 – 26 | 2 · Fine-Tuning a Small Language Model |
-| **3 · Connect** models to your data | 6 Databases · 7 LangChain and RAG | Lec 27 – 38 | 3 · Voice-Enabled RAG Assistant |
+| **3 · Connect** models to your data | 6 Databases · 7 LangChain and RAG | Lec 27 – 38 | 3 · Voice-Enabled Hybrid RAG Assistant |
 | **4 · Act**: build agents | 8 AI agents and their safety · 9 Model Context Protocol · 10 Skills, multi-agent systems and frameworks | Lec 39 – 54 | 4 · Building an Agent Harness |
 
 Stages 1 to 3 are the Generative AI half of the course, and stage 4 is the Agentic AI half. The parts and their numbers are the same as in the README of the course repository.
